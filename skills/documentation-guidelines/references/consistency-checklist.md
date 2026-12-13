@@ -1,16 +1,16 @@
 # Consistency checklist
 
-Repeated edits and partial rewrites leave seams. Read the whole artifact once, top to bottom, with these questions in mind. Fix only what is inconsistent; do not restyle parts that already agree with each other.
+Repeated edits and partial rewrites leave seams. Read the whole artifact once, top to bottom, with these questions in mind. Fix only what is inconsistent, and leave parts that already agree with each other as they are.
 
 ## Terminology
 
-- Is each concept called by one name throughout? (Not "workspace" in one place and "project folder" in another; not "ユーザー" and "利用者" mixed for the same role.)
+- Is each concept called by one name throughout? ("workspace" in one place and "project folder" in another, or 「ユーザー」 and 「利用者」 for the same role, are two names for one concept.)
 - Are abbreviations spelled out on first use and used the same way afterwards?
 - Do code identifiers, filenames, and commands in the prose match the ones actually used in the code or config?
 
 ## Voice and tone
 
-- Is there one register (formal or casual) and one grammatical person throughout? (English: don't switch between "you" and "we"; Japanese: don't mix です・ます with だ・である outside quotations and code comments that follow a different convention.)
+- Is there one register (formal or casual) and one grammatical person throughout? (English: stay with either "you" or "we"; Japanese: use either です・ます or だ・である, except in quotations and code comments that follow their own convention.)
 - Does the level of detail stay steady? A single step explained in three paragraphs next to steps of one line usually marks a patched-in section.
 
 ## Structure
@@ -29,9 +29,9 @@ Repeated edits and partial rewrites leave seams. Read the whole artifact once, t
 
 ## Commit messages and PR descriptions
 
-- Does the subject describe the change itself, not the task that prompted it?
+- Does the subject describe what the change does?
 - Does the body explain what and why for a reviewer who has no access to the conversation?
-- Is anything mentioned that is not actually in the diff?
+- Is everything mentioned actually in the diff?
 
 ## Final read
 

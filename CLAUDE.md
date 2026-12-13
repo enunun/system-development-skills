@@ -11,7 +11,7 @@ Prefix every shell command with `rtk`, including each command in an `&&` chain â
 
 - Skill names are referenced by other repositories as `system-development-skills:<skill-name>`. Do not rename or remove a skill without updating the repositories that use it; prefer adding a new skill over changing the purpose of an existing one.
 - When adding a skill, add it to the list in `README.md` and update the descriptions in `.claude-plugin/marketplace.json` and `plugin.json` if the plugin's scope changes.
-- In this repository, `.claude/skills` is a symlink to `skills/`, so the skills load as project skills under their plain names (such as `finalize-artifacts`) and edits to `skills/` can be tried here.
+- In this repository, `.claude/skills` is a symlink to `skills/`, so the skills load as project skills under their plain names (such as `documentation-guidelines`) and edits to `skills/` can be tried here.
 - `git commit` runs the lefthook hooks. If they fail, fix the reported issues. Do not use `--no-verify`.
 - Run `mise run check` after making changes.
 
@@ -31,15 +31,15 @@ package.json     textlint and markdownlint for the skill Markdown files (skills/
 .markdownlint-rules/  Custom markdownlint rules (SKILL.md frontmatter and length).
 ```
 
-# Artifact Cleanup
+# Documentation Guidelines
 
 ## Golden Rule
 
-**Whenever you produce an artifact, always run the `finalize-artifacts` skill to clean it up before reporting the work as done.**
+**Whenever you produce an artifact, write it following the `documentation-guidelines` skill, and run the skill's final check before reporting the work as done.**
 
 An artifact is any deliverable you create or substantially rewrite: documents, READMEs, code and code comments, config files, scripts, commit messages, PR descriptions, and so on.
 
-- Invoke the skill via the Skill tool (`finalize-artifacts`) after the artifact is written and before the final reply.
-- The skill edits the artifact files in place. Do not append a changelog of the cleanup to the artifact; in the final reply, mention what changed in a sentence or two at most unless the user asks for a full report.
-- Skip it only for replies that produce no artifact (answering questions, explaining code, running read-only commands).
-- Loaded from `skills/finalize-artifacts/` through the `.claude/skills` symlink.
+- Invoke the skill via the Skill tool (`documentation-guidelines`) before you start writing the artifact, and run its final check before the final reply.
+- The final check edits the artifact files in place. Report what it changed in the final reply, in a sentence or two at most unless the user asks for a full report.
+- Replies that produce no artifact (answering questions, explaining code, running read-only commands) need neither.
+- Loaded from `skills/documentation-guidelines/` through the `.claude/skills` symlink.
