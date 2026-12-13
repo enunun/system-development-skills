@@ -70,7 +70,7 @@ The exercise's `docs/iteration-N.md` follows this outline. Write the headings in
     - The solution's design documents match the implementation, including the design-to-code check script if the repository has one.
     - Running the solution reproduces the roadmap's usage examples.
     - If later Iterations already exist, Iteration N+1's exercise still matches Iteration N's solution. Otherwise, fix the exercises from N+1 onward, and their solutions if affected.
-12. Polish all prose written for this Iteration with the `finalize-artifacts` skill: both packages' `README.md`, `TESTLIST.md` and `docs/iteration-N.md`, the solution's design documents, code comments and the notes. Look especially for excuse-like sentences that break principle 9.
+12. Check all prose written for this Iteration against the `documentation-guidelines` skill: both packages' `README.md`, `TESTLIST.md` and `docs/iteration-N.md`, the solution's design documents, code comments and the notes. Look especially for excuse-like sentences that break principle 9.
 
 ## Adding an Iteration
 

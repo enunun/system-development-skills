@@ -48,4 +48,4 @@ These apply to everything the skill writes. The Iteration-building reference exp
 - **Explain before use.** New syntax, concepts and tools are explained in the notes of the Iteration that first uses them, before the solution uses them.
 - **Write affirmatively.** Describe what is built and learned instead of excusing how the material is built ("… is not used here"). Refer to later Iterations positively ("Iteration N will …").
 - **Show real output.** REPL results, compiler messages, test failures and program output in the material are copied from actual runs, never guessed.
-- **Polish before reporting.** Finish all prose with the `finalize-artifacts` skill (`system-development-skills:finalize-artifacts` when this skill is loaded as a plugin).
+- **Follow the documentation guidelines.** Write all prose following the `documentation-guidelines` skill (`system-development-skills:documentation-guidelines` when this skill is loaded as a plugin).

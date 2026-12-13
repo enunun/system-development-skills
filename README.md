@@ -4,7 +4,7 @@
 
 ## 収録スキル
 
-- `finalize-artifacts`: 成果物(ドキュメント，コード，コミットメッセージなど)を，会話の経緯を知らない読み手向けに仕上げる手順．
+- `documentation-guidelines`: 成果物(ドキュメント，コード，コミットメッセージなど)を，会話の経緯を知らない読み手が読めるように書くための指針．
 - `build-handson`: 学習者が1つのプログラムをIterationごとにテスト駆動で育てるハンズオン教材を，対象者・題材・設計書をユーザーと決めてから作る手順．
 
 ## 参照する側の設定
@@ -30,7 +30,7 @@
 設定を追記しただけでは，スキルは使えるようにならない．
 Claude Codeの「Manage plugins」メニューを開き，`system-development-skills`プラグインを明示的に追加する．
 
-有効化されたスキルは，`system-development-skills:finalize-artifacts`のように，`プラグイン名:スキル名`の形で呼び出される．
+有効化されたスキルは，`system-development-skills:documentation-guidelines`のように，`プラグイン名:スキル名`の形で呼び出される．
 
 ## スキルを追加する
 
@@ -38,7 +38,7 @@ Claude Codeの「Manage plugins」メニューを開き，`system-development-sk
 プラグインの扱う範囲が変わるときは，`.claude-plugin/marketplace.json`と`plugin.json`のdescriptionも書き換える．
 
 このリポジトリでは，`.claude/skills`を`skills/`へのシンボリックリンクにしている．
-スキルはプロジェクトのスキルとして，`finalize-artifacts`のような名前で読み込まれる．
+スキルはプロジェクトのスキルとして，`documentation-guidelines`のような名前で読み込まれる．
 編集中のスキルを，pushする前にこのリポジトリの中で試せる．
 
 ## 開発環境
