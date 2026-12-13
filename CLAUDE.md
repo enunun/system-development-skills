@@ -35,11 +35,10 @@ package.json     textlint and markdownlint for the skill Markdown files (skills/
 
 ## Golden Rule
 
-**Whenever you produce an artifact, write it following the `documentation-guidelines` skill, and run the skill's final check before reporting the work as done.**
+**Whenever you produce an artifact, write it following the `documentation-guidelines` skill. The work is done when the artifact meets every guideline.**
 
 An artifact is any deliverable you create or substantially rewrite: documents, READMEs, code and code comments, config files, scripts, commit messages, PR descriptions, and so on.
 
-- Invoke the skill via the Skill tool (`documentation-guidelines`) before you start writing the artifact, and run its final check before the final reply.
-- The final check edits the artifact files in place. Report what it changed in the final reply, in a sentence or two at most unless the user asks for a full report.
-- Replies that produce no artifact (answering questions, explaining code, running read-only commands) need neither.
+- Invoke the skill via the Skill tool (`documentation-guidelines`) before you start writing the artifact.
+- Replies that produce no artifact (answering questions, explaining code, running read-only commands) need no skill.
 - Loaded from `skills/documentation-guidelines/` through the `.claude/skills` symlink.
